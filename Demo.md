@@ -1,12 +1,6 @@
-# JavaDoc 及 Demo
-
-## Java Doc
-
-详细的``` Java Doc``` 请访问 [yunhetong SDK Java Doc](https://lvxundev.github.io/yunhetong-sdk-java/javaDoc.html)
-
 # Demo
 
-更具体的例子请参考 [Java SDK Demo](https://github.com/lvxunDev/yunhetong-java-sdk-demo)
+yunhetong php SDK 的 Demo 在example 目录下，直接将整个下到的 SDK 连同 example 扔到 wamp 或者 lanp 之类的服务器直接访问/example/index.html 就可以了。
 
 
 

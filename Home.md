@@ -1,10 +1,10 @@
 # php SDK 接入快速上手
 
 首先，要有一定的 PHP 基础
-然后，使用 Maven 或者 Gradle
 
 # 0x00 目录结构
 
+```
 phpSDK
 |
 |-------docs     // 一些说明文档
@@ -17,7 +17,7 @@ phpSDK
 |         |---- LxSDKManager.class.php      // 客户最主要使用的一个类
 |         |---- LxSecretManager.class.php   // 加解密管理类，客户一般不需要调用
 |         |---- StringUtils.php             // 字符串处理的工具类
-
+```
 # 0x01 初始化 LxSDKManager
 
 为了方便，这里我们建一个资源类```R.php```,并添加如下代码：
